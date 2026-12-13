@@ -1,4 +1,5 @@
-.claude/
+.claude/*
+!.claude/skills/
 runs/
 .DS_Store
 .story-frames/
